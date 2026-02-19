@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "title": "Clean Code - Updated",
+        "author": "Robert C. Martin",
+        "isbn": "978-0132350884",
+        "year": 2008
+    },
+    {
+        "id": 2,
+        "title": "The Pragmatic Programmer",
+        "author": "Andrew Hunt",
+        "isbn": "978-0135957059",
+        "year": 2019
+    }
+]

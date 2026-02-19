@@ -1,0 +1,32 @@
+en Postman:
+
+1-Créer livre 1
+Post: http://localhost:8091/index.php
+body raw: {"title":"Clean Code","author":"Robert C. Martin","isbn":"978-0132350884","year":2008}
+
+2-Get Lister tous les livres
+GET: http://localhost:8091/index.php
+
+3- GET — Récupérer livre 1
+GET: http://localhost:8091/index.php/1
+
+4- GET — Livre inexistant (404)
+GET: http://localhost:8091/index.php/999
+
+5- PUT — Modifier livre 1
+PUT: http://localhost:8091/index.php/1
+body raw: {"title":"Clean Code - Updated"}
+
+6- PUT — Livre inexistant (404)
+PUT: http://localhost:8091/index.php/999
+body raw: {"title":"Clean Code - Updated"}
+
+7- DELETE — Supprimer livre 1
+DELETE: http://localhost:8091/index.php/1
+
+8- DELETE — Livre inexistant (404)
+DELETE: http://localhost:8091/index.php/999
+
+9- POST — Données invalides (400)
+POST: http://localhost:8091/index.php
+body raw: {"title":"","author":"Robert C. Martin","isbn":"978-0132350884","year":2008}
